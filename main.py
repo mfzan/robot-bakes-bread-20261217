@@ -1,3 +1,4 @@
+# Earnest flour-dusted robot proudly presenting a lopsided loaf: huge dome, tiny nub.
 import math, os, struct, zlib
 
 S = 2
@@ -216,4 +217,6 @@ for dx,dy in [(240,560),(790,540),(300,905),(700,925)]:
     ell(dx,dy,9,9,FLOUR)
 
 ell(255,640,8,8,FLOUR); ell(770,610,7,7,FLOUR)  # last flour motes in the air
+# Final output: downsampled 1024x1024 PNG of the robot and lopsided loaf.
+assert len(buf) == W * W * 3, "frame buffer size mismatch"
 save('/output/entry.png')
