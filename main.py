@@ -215,4 +215,5 @@ for px,py,pr in [(150,640,34),(195,600,24),(880,630,32),(845,585,22),(512,150,0)
 for dx,dy in [(240,560),(790,540),(300,905),(700,925)]:
     ell(dx,dy,9,9,FLOUR)
 
+ell(255,640,8,8,FLOUR); ell(770,610,7,7,FLOUR)  # last flour motes in the air
 save('/output/entry.png')
